@@ -1,0 +1,166 @@
+.location-container {
+  height: calc(100vh - 60px);
+  padding: 4rem 2rem;
+  text-align: center;
+  color: #ffffff;
+  background-image:
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("../../assets/vascoVasques.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.location-container h2 {
+  font-size: 3.5rem;
+  color: #fff; /* Mantém branco */
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 2rem;
+  position: relative;
+  z-index: 1;
+  background: none; /* Remove gradiente para cor sólida branca */
+  -webkit-background-clip: initial;
+  -webkit-text-fill-color: initial;
+  background-clip: initial;
+  text-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Aumenta a fonte do p */
+.location-container p {
+  font-size: 1.7rem;
+  color: #ffffff;
+  line-height: 1.8;
+  text-align: center;
+  max-width: 800px;
+  margin-bottom: 2rem;
+  position: relative;
+  z-index: 1;
+  font-weight: 400;
+  letter-spacing: 0.025em;
+}
+
+/* Centraliza h1 e p */
+.location-container h1,
+.location-container p {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.location-container a {
+  position: static;
+  margin: 2rem auto 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 2rem;
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.location-container a:hover  {
+  scale: 1.05;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Responsividade para notebooks */
+@media (max-width: 1200px) {
+  .location-container {
+    margin: 4rem auto 6rem 0;
+    padding: 4rem 1.5rem;
+  }
+  
+  .location-container h1 {
+    font-size: 3rem;
+  }
+  
+  .location-container iframe {
+    height: 400px;
+  }
+}
+
+/* Responsividade para tablets */
+@media (max-width: 768px) {
+  .location-container {
+    margin: 4rem auto 6rem 0;
+    padding: 3rem 1rem;
+  }
+  
+  .location-container h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .location-container p {
+    font-size: 1.125rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .location-container iframe {
+    height: 350px;
+  }
+}
+
+/* Responsividade para smartphones */
+@media (max-width: 480px) {
+  .location-container {
+    margin: 4rem auto 6rem 0;
+    padding: 2rem 0.5rem;
+  }
+  
+  .location-container h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .location-container p {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .location-container iframe {
+    height: 250px;
+  }
+}
+
+/* Animação de entrada */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.location-container {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+
+
+
+@media(min-width: 576px){}
+
+
+@media(min-width: 768px){}
+
+
+@media(min-width: 992px){}
+
+@media(min-width: 1200px){
+
+}
